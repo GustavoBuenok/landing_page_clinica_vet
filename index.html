@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare - Clínica Veterinária</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+    <header class="header" id="header">
+      <div class="container">
+        <div class="logo">
+          <span class="logo-icon">🐾</span>
+          <span class="logo-text">PetCare</span>
+        </div>
+        <nav class="nav" id="nav">
+          <a href="#inicio" class="nav-link">Início</a>
+          <a href="#servicos" class="nav-link">Serviços</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+        <button class="mobile-menu" id="mobile-menu" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">Cuidado e Carinho para seu Melhor Amigo</h1>
+            <p class="hero-description">Clínica veterinária com profissionais especializados, prontos para cuidar da saúde e bem-estar do seu pet com todo amor que ele merece.</p>
+            <div class="hero-buttons">
+              <a href="#contato" class="btn btn-primary">Agendar Consulta</a>
+              <a href="#servicos" class="btn btn-secondary">Nossos Serviços</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.pexels.com/photos/4587998/pexels-photo-4587998.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veterinário cuidando de um cachorro">
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="servicos">
+        <div class="container">
+          <h2 class="section-title">Nossos Serviços</h2>
+          <p class="section-subtitle">Oferecemos cuidados completos para seu pet</p>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">🏥</div>
+              <h3 class="service-title">Consultas Gerais</h3>
+              <p class="service-description">Atendimento completo com check-up detalhado e orientações sobre a saúde do seu pet.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">💉</div>
+              <h3 class="service-title">Vacinação</h3>
+              <p class="service-description">Cartão de vacinação completo para proteger seu pet contra diversas doenças.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">🔬</div>
+              <h3 class="service-title">Exames Laboratoriais</h3>
+              <p class="service-description">Laboratório próprio com resultados rápidos e precisos para diagnósticos eficientes.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">✂️</div>
+              <h3 class="service-title">Banho e Tosa</h3>
+              <p class="service-description">Serviços de estética com produtos de qualidade e profissionais capacitados.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">🏨</div>
+              <h3 class="service-title">Internação</h3>
+              <p class="service-description">Estrutura completa para internação com monitoramento 24 horas.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">🚑</div>
+              <h3 class="service-title">Emergência</h3>
+              <p class="service-description">Atendimento de urgência disponível para casos emergenciais.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="sobre">
+        <div class="container about-content">
+          <div class="about-image">
+            <img src="https://images.pexels.com/photos/6235233/pexels-photo-6235233.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipe veterinária">
+          </div>
+          <div class="about-text">
+            <h2 class="section-title">Sobre a PetCare</h2>
+            <p class="about-description">Há mais de 15 anos dedicados ao cuidado e bem-estar dos animais. Nossa equipe é formada por veterinários especializados e apaixonados pelo que fazem.</p>
+            <div class="stats">
+              <div class="stat">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Anos de Experiência</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">10k+</span>
+                <span class="stat-label">Pets Atendidos</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Clientes Satisfeitos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="container">
+          <h2 class="section-title">Entre em Contato</h2>
+          <p class="section-subtitle">Agende uma consulta ou tire suas dúvidas</p>
+
+          <div class="contact-content">
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label for="name">Nome Completo</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+
+              <div class="form-group">
+                <label for="pet">Nome do Pet</label>
+                <input type="text" id="pet" name="pet" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="message">Mensagem</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+
+            <div class="contact-info">
+              <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-text">
+                  <h4>Endereço</h4>
+                  <p>Rua dos Pets, 123 - Centro<br>São Paulo, SP</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div class="info-text">
+                  <h4>Telefone</h4>
+                  <p>(11) 98765-4321<br>(11) 3456-7890</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">⏰</div>
+                <div class="info-text">
+                  <h4>Horário</h4>
+                  <p>Seg - Sex: 8h às 19h<br>Sáb: 8h às 14h</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="logo">
+              <span class="logo-icon">🐾</span>
+              <span class="logo-text">PetCare</span>
+            </div>
+            <p>Cuidando do seu pet com amor e profissionalismo.</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>Links Rápidos</h4>
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+          </div>
+
+          <div class="footer-section">
+            <h4>Redes Sociais</h4>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 PetCare Clínica Veterinária. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
